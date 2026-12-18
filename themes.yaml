@@ -19,7 +19,7 @@ themes:
       - physical-activity-frontoparietal-tbi-2024
       - axonal-injury-sleep-memory-tbi-2024
 
-  - name: Movement and brain health
+  - name: Brain Health in Older Adults
     color: '#5f8a3a'
     papers:
       - fitness-white-matter-older-adults-2025
