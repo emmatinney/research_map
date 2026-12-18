@@ -1,289 +1,151 @@
-# Your papers. Replace this example (a made-up scholar, made-up papers) with your own.
-#
-# name:   your name as it appears in author lists; it is shown in bold on the cards
-# title:  the page heading (optional)
-# intro:  one line under the heading (optional; **word** makes a word bold)
-#
-# Each paper:
-#   key       a short unique id, used in themes.yaml (e.g. placeholder2024nonresponse)
-#   title     the full title (in quotes if it contains a colon)
-#   handle    optional: a short label shown when you point at the dot (for long titles)
-#   authors   a list of names
-#   year      a year, or a word such as "forthcoming"
-#   status    published (filled dot) or working (hollow dot); default published
-#   posted    optional, for a published paper: the year it first came out as a working paper. The
-#             timeline then shows that year too when you point at the paper
-#   venue     the journal or "Working paper"
-#   url       where the paper lives (a PDF, a journal page, SSRN, arXiv ...)
-#   summary   optional: one sentence shown on the card instead of the abstract
-#   abstract  the abstract; its words decide which papers are linked
-#   image     optional: a picture for the card, e.g. images/placeholder2024nonresponse.png
-
-name: Alex Placeholder
-title: "Fictional example: Alex Placeholder's research map"
-intro: "A **MADE-UP** scholar with **MADE-UP** papers, coauthors and journals, to show what the map looks like."
+name: Emma M Tinney
+title: "Emma M Tinney's Research"
+intro: "Research on brain injury, recovery, exercise, and brain health across the lifespan."
 
 papers:
-
-  # --- Survey methods ---------------------------------------------------------------------------
-
-  - key: placeholder2026satisficing
-    title: "Speeders and Straightliners: Detecting Satisficing in Online Panels"
-    handle: Detecting Satisficing in Online Panels
-    authors: [Alex Placeholder, A. Coauthor]
+  # Concise topic summaries are paraphrased from the publication titles, not publisher abstracts.
+  - key: concussion-womens-health-2026
+    title: "The Real-World Impact of Concussions on the Neuropsychological and Menstrual Health of Women"
+    authors: [Priya Ravi, Amanda Yad-El Ugboji, Grace Osborne, Maya Jokhadze, Beverly Oleka, Fizza Fatima, Celestin Niyomugabo, Meredith Snook, Emma M Tinney, Goretti Espana-Irla, Kuo-Ting (Tim) Huang, Martina Anto-Ocrah]
     year: 2026
     status: working
-    venue: Working paper (fictional)
-    url: https://example.org/placeholder2026satisficing
-    abstract: >
-      Respondents in online panels often answer quickly and pick the same option down a grid. We
-      compare six ways to flag such satisficing respondents using response times, grid patterns and
-      attention checks across four online panels. Simple response-time cutoffs flag many careful
-      respondents, while a combined score recovers known low-effort answers best. Dropping flagged
-      respondents changes few substantive estimates but shrinks their variance.
+    venue: medRxiv
+    url: https://www.medrxiv.org/content/10.64898/2026.08.21.26361020v1
+    summary: Examines how concussion relates to women's neuropsychological and menstrual health in real-world settings.
 
-  - key: placeholder2025weighting
-    title: Weighting Online Panels to Election Benchmarks
-    authors: [Alex Placeholder, B. Coauthor]
+  - key: exertional-bike-test-mtbi-2026
+    title: "Feasibility of a modified exertional bike test to threshold virtual aerobic exercise intervention sessions in community-dwelling individuals with mild traumatic brain injury"
+    authors: [Mark Nwakamma, Emma M Tinney, Goretti Espana-Irla, Madeleine Perko, Ryan Luke Sodermann, Jacqueline Caefer, Julia Manczurowsky, Charles H. Hillman, Alexandra M Stillman, Timothy P. Morris]
+    year: 2026
+    venue: Restorative Neurology and Neuroscience
+    url: https://journals.sagepub.com/doi/10.1177/09226028261496160
+    summary: Evaluates the feasibility of using a modified exertional bike test to set the intensity of virtual aerobic exercise sessions for people with mild traumatic brain injury.
+
+  - key: eeg-tbi-review-2026
+    title: "Resting-State EEG Spectral Power Alterations Following Traumatic Brain Injury: A Comprehensive Systematic Review and Meta-Analysis of Clinical and Injury-Related Moderators"
+    authors: [Mark Nwakamma, Emma M Tinney, Brooke M. Ingemi, Charles H. Hillman, Timothy P Morris]
+    year: 2026
+    venue: Brain Injury
+    url: https://doi.org/10.1080/02699052.2026.2722231
+    summary: Reviews and combines evidence on resting-state EEG spectral power after traumatic brain injury, including clinical and injury-related factors.
+
+  - key: activity-sleep-tbi-recovery-2026
+    title: "Sex and Gender Differences in Physical Activity, Sedentary Behavior, and Sleep During Traumatic Brain Injury Recovery"
+    authors: [Goretti Espana-Irla, Madeleine Perko, Emma M Tinney, Mark Nwakamma, Martina Anto-Ocrah, Timothy P Morris]
+    year: 2026
+    venue: European Journal of Sport Science
+    url: https://onlinelibrary.wiley.com/doi/10.1002/ejsc.70248
+    summary: Examines sex and gender differences in physical activity, sedentary behavior, and sleep during recovery from traumatic brain injury.
+
+  - key: corpus-callosum-tbi-women-2026
+    title: "Traumatic Brain Injury Associated with Altered Corpus Callosum Microstructure in Females: Exploring the Roles of Menopause Timing and Hormone Therapy in UK Biobank"
+    authors: [Goretti Espana-Irla, Emma M Tinney, Madeleine L. Perko, Mark Nwakamma, Stephanie Noble, Timothy P Morris]
+    year: 2026
+    venue: Women's Health
+    url: https://journals.sagepub.com/doi/10.1177/17455057261485060
+    summary: Investigates corpus callosum microstructure after traumatic brain injury in females and considers menopause timing and hormone therapy.
+
+  - key: walking-after-tbi-2026
+    title: "Planning, Reminders and Micro-Incentives to Walk After Traumatic Brain Injury: A Pilot Randomized Control Trial"
+    authors: [Timothy P Morris, Emma M Tinney, Skye Toral, Amanda O'Brien, Elda Gobena, Lexie Hackman, Mark C Nwakamma, Madeleine L Perko, Erin Orchard, Hannah Odom, Colette Chen, Jeremy Hwang, Alexandra Stillman, Arthur F. Kramer, Goretti Espanya-Irla]
+    year: 2026
+    status: working
+    venue: medRxiv
+    url: https://www.medrxiv.org/content/10.64898/2026.02.26.26347181v1
+    summary: Tests a pilot intervention using planning, reminders, and small incentives to encourage walking after traumatic brain injury.
+
+  - key: aerobic-exercise-executive-function-tbi-2026
+    title: "Aerobic exercise improves executive function after traumatic brain injury via changes to the functional connectivity of the anterior cingulate cortex"
+    authors: [Emma M Tinney, Mark C Nwakamma, Goretti Espana-Irla, Lauren Kong, Colette Chen, Jeremy Hwang, Amanda O'Brien, Madeleine Perko, Ryan Luke Sodemann, Jacqueline Caefer, Julia Manczurowsky, Charles H Hillman, Alexandra Stillman, Timothy P Morris]
+    year: 2026
+    venue: European Journal of Neuroscience
+    url: https://www.medrxiv.org/content/10.64898/2026.02.27.26347275v1
+    summary: Examines aerobic exercise, executive function after traumatic brain injury, and functional connectivity in the anterior cingulate cortex.
+
+  - key: virtual-exercise-mtbi-trial-2026
+    title: "The Feasibility and Efficacy of a Virtual, Symptom-Guided Aerobic Exercise Intervention to Improve Cognition in Mild Traumatic Brain Injury: A Single-Blind Pilot Randomized Control Trial With an Active Comparator Group"
+    authors: [Emma M Tinney, Mark C Nwakamma, Goretti Espana-Irla, Lauren Kong, Colette Chen, Jeremy Hwang, Amanda O'Brien, Madeleine Perko, Ryan Luke Sodemann, Jacqueline Caefer, Julia Manczurowsky, Charles H Hillman, Alexandra Stillman, Timothy P Morris]
+    year: 2026
+    venue: Journal of Head Trauma Rehabilitation
+    url: https://journals.lww.com/headtraumarehab/fulltext/9900/the_feasibility_and_efficacy_of_a_virtual,.377.aspx
+    summary: Assesses a virtual, symptom-guided aerobic exercise intervention intended to improve cognition in people with mild traumatic brain injury.
+
+  - key: techs-protocol-2026
+    title: "The Exercise and Concussion Health Study (TECHS): Pilot and Feasibility Protocol"
+    authors: [Emma M Tinney, Mark Nwakamma, Goretti Espana-Irla, Madeleine Perko, Ryan Luke Sodermann, Jacqueline Caefer, Julia Manczurowsky, Charles H. Hillman, Alexandra M Stillman, Timothy P. Morris]
+    year: 2026
+    venue: Contemporary Clinical Trials Communications
+    url: https://www.sciencedirect.com/science/article/pii/S2451865426000153
+    summary: Describes the pilot and feasibility protocol for the Exercise and Concussion Health Study.
+
+  - key: fitness-white-matter-older-adults-2025
+    title: "White Matter Microstructure Mediates the Association between Cardiorespiratory Fitness and Cognitive Performance in Older Adults"
+    authors: [Emma M Tinney, Aaron E.L. Warren, Meishan Ai, Amanda O'Brien, Hannah Odom, Brad Sutto, Shivangi Jain, Chaeryon Kang, Haiqing Huang, Lu Wan, Lauren Oberlin, George Grove, John M. Jakicic, Audrey M. Collins, Kelsey R. Sewell, Jeffrey M. Burns, Edward McAuley, Arthur F. Kramer, Kirk I. Erickson, Charles H Hillman]
     year: 2025
-    posted: 2022
-    venue: Fictional Methods Review
-    url: https://example.org/placeholder2025weighting
-    abstract: >
-      Online panels are cheap but their respondents differ from the population. We test whether
-      weighting online panels on past vote and turnout, in addition to demographics, brings survey
-      estimates closer to official election results. Weighting on past vote removes about half of the
-      remaining error in vote-share estimates, but it does little for questions unrelated to politics.
+    venue: "Alzheimer's & Dementia: Translational Research & Clinical Interventions"
+    url: https://alz-journals.onlinelibrary.wiley.com/doi/10.1002/trc2.70125
+    summary: Examines how white matter microstructure relates to cardiorespiratory fitness and cognitive performance in older adults.
 
-  - key: placeholder2024nonresponse
-    title: "Who Answers? Nonresponse Bias in Telephone and Online Surveys"
-    handle: Nonresponse Bias in Phone and Online Surveys
-    authors: [Alex Placeholder, C. Coauthor, D. Coauthor]
-    year: 2024
-    venue: Journal of Fictional Politics
-    url: https://example.org/placeholder2024nonresponse
-    abstract: >
-      Falling response rates raise the worry that people who answer surveys differ from those who do
-      not. Linking a telephone survey and an online survey to a voter file, we measure nonresponse bias
-      directly. Respondents in both modes are more likely to have voted and to be interested in
-      politics; weighting on demographics removes little of this nonresponse bias.
-
-  - key: placeholder2023list
-    title: "Asking About Sensitive Topics: A Validation Study of List Experiments"
-    authors: [Alex Placeholder, E. Coauthor]
-    year: 2023
-    posted: 2020
-    venue: Fictional Methods Review
-    url: https://example.org/placeholder2023list
-    abstract: >
-      List experiments let respondents report sensitive behavior without revealing their own answer.
-      We validate list experiments against official records of a sensitive behavior and find that they
-      reduce underreporting but add noise. We give guidance on design: the number of control items,
-      their correlation, and the sample size needed for useful estimates.
-
-  - key: placeholder2021mode
-    title: Mode Effects in Mixed-Mode Surveys
-    authors: [C. Coauthor, Alex Placeholder]
-    year: 2021
-    venue: Fictional Opinion Quarterly
-    url: https://example.org/placeholder2021mode
-    abstract: >
-      Many surveys now combine telephone, online and mail modes. Randomly assigning respondents to
-      modes, we separate mode effects on answers from differences in who responds in each mode. Mode
-      effects are large for sensitive questions and small for factual ones; online respondents give
-      fewer socially desirable answers.
-
-  - key: placeholder2019attention
-    title: Attention Checks and Data Quality in Online Surveys
-    authors: [Alex Placeholder]
-    year: 2019
-    venue: Fictional Methods Review
-    url: https://example.org/placeholder2019attention
-    abstract: >
-      Attention checks are a common screen for careless respondents in online surveys. In three
-      experiments, failing an attention check predicts lower data quality, but excluding those who fail
-      changes the sample in ways that bias estimates. We recommend reporting results with and without
-      the exclusion rather than dropping respondents by default.
-
-  - key: placeholder2017panel
-    title: Panel Conditioning in Long-Running Political Surveys
-    authors: [Alex Placeholder, F. Coauthor]
-    year: 2017
-    venue: Journal of Fictional Politics
-    url: https://example.org/placeholder2017panel
-    abstract: >
-      Answering the same political questions repeatedly may change how panel members think and act.
-      Comparing fresh respondents with long-time members of a political panel, we find that panel
-      conditioning raises reported interest in politics and reported turnout, but not opinions on
-      policy questions.
-
-  - key: placeholder2015social
-    title: Social Desirability and Self-Reported Political Behavior
-    authors: [Alex Placeholder]
-    year: 2015
-    venue: Fictional Opinion Quarterly
-    url: https://example.org/placeholder2015social
-    abstract: >
-      People overstate behavior they see as good citizenship. Using a question wording experiment, we
-      show that face-saving response options reduce reported turnout, reported donations and reported
-      attendance at political meetings, consistent with social desirability bias in self-reports.
-
-  # --- Elections and turnout ---------------------------------------------------------------------
-
-  - key: placeholder2026mail
-    title: Mail Voting and the Turnout of Young Voters
-    authors: [Alex Placeholder, G. Coauthor]
-    year: 2026
-    status: working
-    venue: Working paper (fictional)
-    url: https://example.org/placeholder2026mail
-    abstract: >
-      Several states moved to sending every registered voter a mail ballot. Using the staggered
-      adoption of all-mail elections across counties and individual records from the voter file, we
-      estimate effects on turnout by age. Mail voting raises the turnout of young voters most, by about
-      four points, and the effect grows in later elections.
-
-  - key: placeholder2025registration
-    title: "Automatic Voter Registration: Who Joins the Rolls and Who Votes"
-    handle: Automatic Voter Registration
-    authors: [G. Coauthor, Alex Placeholder, H. Coauthor]
-    year: forthcoming
-    venue: Review of Fictional Elections
-    url: https://example.org/placeholder2025registration
-    abstract: >
-      Automatic voter registration adds people to the voter rolls when they visit a state agency. We
-      follow new registrants in the voter file and find that automatic registration adds many people
-      who would not have registered, but few of them vote in the next election. Turnout gains are
-      concentrated among young and recently moved residents.
-
-  - key: placeholder2024polling
-    title: Polling Place Closures and Turnout
-    authors: [Alex Placeholder, H. Coauthor]
-    year: 2024
-    venue: Journal of Fictional Politics
-    url: https://example.org/placeholder2024polling
-    abstract: >
-      Counties closed polling places after rules for oversight changed. Comparing voters whose polling
-      place closed with neighbors whose polling place stayed open, we find that a closure lowers
-      election day turnout by two points; mail voting makes up only part of the drop. Effects are
-      largest where the new polling place is far away.
-
-  - key: placeholder2022validated
-    title: "Overreporting Turnout: Evidence from Validated Vote in Surveys"
-    authors: [Alex Placeholder, D. Coauthor]
-    year: 2022
-    venue: Fictional Opinion Quarterly
-    url: https://example.org/placeholder2022validated
-    abstract: >
-      Surveys report turnout well above official figures. Matching respondents from three surveys to
-      the voter file, we separate overreporting from the higher turnout of people who take surveys.
-      Overreporting is most common among educated and politically interested respondents, so
-      self-reported turnout overstates the gap in turnout between groups.
-
-  - key: placeholder2020wait
-    title: Waiting Times at the Polls
-    authors: [H. Coauthor, Alex Placeholder]
-    year: 2020
-    venue: Review of Fictional Elections
-    url: https://example.org/placeholder2020wait
-    abstract: >
-      Long lines on election day may keep people from voting. Using smartphone location data from
-      polling places, we measure waiting times nationwide. Voters in poorer neighborhoods wait longer;
-      a long wait in one election lowers the chance a voter turns out in the next election.
-
-  - key: placeholder2018reminders
-    title: Do Text Message Reminders Raise Turnout?
-    authors: [Alex Placeholder, J. Coauthor]
-    year: 2018
-    venue: Journal of Fictional Politics
-    url: https://example.org/placeholder2018reminders
-    abstract: >
-      In a field experiment with half a million registered voters, we sent text message reminders
-      before a local election. Reminders raised turnout by less than one point overall, and more for
-      voters who had voted in the last local election. Reminders that named the polling place worked
-      best.
-
-  - key: placeholder2016local
-    title: Turnout in Local Elections
-    authors: [Alex Placeholder]
-    year: 2016
-    venue: Review of Fictional Elections
-    url: https://example.org/placeholder2016local
-    abstract: >
-      Turnout in local elections is often below a quarter of registered voters. Using election
-      results from two thousand cities, we show that holding local elections on the same day as
-      national elections doubles turnout and makes local voters look more like the city's residents.
-
-  # --- Climate opinion -----------------------------------------------------------------------------
-
-  - key: placeholder2026heat
-    title: Heat Waves and Climate Change Concern
-    authors: [Alex Placeholder, I. Coauthor]
-    year: 2026
-    status: working
-    venue: Working paper (fictional)
-    url: https://example.org/placeholder2026heat
-    abstract: >
-      Do people worry more about climate change after a local heat wave? Linking daily temperature
-      records to a large rolling survey, we find that concern about climate change rises after
-      unusually hot weeks and fades within a month. The rise is similar across party lines.
-
-  - key: placeholder2025carbon
-    title: Framing a Carbon Tax
-    authors: [I. Coauthor, Alex Placeholder]
+  - key: connectivity-mtbi-cognition-2025
+    title: "Functional connectivity patterns following mild traumatic brain injury and the association with longitudinal cognitive function"
+    authors: [Goretti Espana-Irla, Emma M Tinney, Meishan Ai, Mark Nwakamma, Timothy P Morris]
     year: 2025
-    status: working
-    venue: Working paper (fictional)
-    url: https://example.org/placeholder2025carbon
-    abstract: >
-      Support for a carbon tax depends on how it is described. In a survey experiment in four
-      countries, telling respondents that revenue is returned as a dividend raises support for a carbon
-      tax by ten points; mentioning climate change in the framing has little effect once the dividend
-      is described.
+    venue: Human Brain Mapping
+    url: https://onlinelibrary.wiley.com/doi/10.1002/hbm.70237
+    summary: Studies functional connectivity patterns after mild traumatic brain injury and their relationship with cognitive function over time.
 
-  - key: placeholder2024weather
-    title: Extreme Weather and Vote Choice
-    authors: [Alex Placeholder, I. Coauthor, F. Coauthor]
+  - key: brain-connectivity-physical-activity-aging-2025
+    title: "Brain resting-state functional connectivity mediates the age-associated decline in physical activity engagement"
+    authors: [Meishan Ai, Emma M Tinney, Goretti Espana-Irla, Charles H Hillman, Arthur F Kramer, Timothy P Morris]
+    year: 2025
+    venue: Gerontology
+    url: https://academic.oup.com/biomedgerontology/advance-article/doi/10.1093/gerona/glaf075/8115489
+    summary: Examines resting-state brain connectivity in relation to age-associated changes in physical activity engagement.
+
+  - key: white-matter-cognitive-aging-2024
+    title: "Understanding Cognitive Aging through White Matter: A Fixel-Based Analysis"
+    authors: [Emma M Tinney, Aaron E.L. Warren, Meishan Ai, Timothy P. Morris, Amanda O'Brien, Hannah Odom, Brad Sutto, Shivangi Jain, Chaeryon Kang, Haiqing Huang, Lu Wan, Lauren Oberlin, Jeffrey M. Burns, Edward McAuley, Arthur F. Kramer, Kirk I. Erickson, Charles H Hillman]
     year: 2024
-    posted: 2022
-    venue: Journal of Fictional Politics
-    url: https://example.org/placeholder2024weather
-    abstract: >
-      Floods and wildfires may change how people vote. Comparing election results in counties hit by
-      extreme weather with similar counties nearby, we find small gains for green parties after a
-      disaster and a drop in turnout where damage was severe. Effects fade by the following election.
+    venue: Human Brain Mapping
+    url: https://onlinelibrary.wiley.com/doi/10.1002/hbm.70121
+    summary: Uses a fixel-based analysis of white matter to study cognitive aging.
 
-  - key: placeholder2023trust
-    title: Trust in Scientists and Climate Policy Support
-    authors: [E. Coauthor, Alex Placeholder]
+  - key: choroid-plexus-tbi-2024
+    title: "Choroid Plexus Volume is Only Increased Early After Traumatic Brain Injury and Only in Those with Positive Head CT Scans"
+    authors: [Emma M Tinney, Ryan Luke Sodemann, Goretti Espana-Irla, Madeline Perko, Charles H Hillman, Timothy P Morris]
+    year: 2024
+    venue: Neurotrauma Reports
+    url: https://www.liebertpub.com/doi/10.1089/neur.2024.0093
+    summary: Examines changes in choroid plexus volume after traumatic brain injury in relation to timing and head CT findings.
+
+  - key: physical-activity-frontoparietal-tbi-2024
+    title: "Physical Activity and Frontoparietal Network Connectivity in Traumatic Brain Injury"
+    authors: [Emma M Tinney, Meishan Ai, Goretti Espana-Irla, Charles H Hillman, Timothy P Morris]
+    year: 2024
+    venue: Brain and Behavior
+    url: https://onlinelibrary.wiley.com/doi/10.1002/brb3.70022
+    summary: Investigates physical activity and frontoparietal network connectivity in people with traumatic brain injury.
+
+  - key: axonal-injury-sleep-memory-tbi-2024
+    title: "Axonal Injury, Sleep Disturbances, and Memory following Traumatic Brain Injury"
+    authors: [Emma M Tinney, Goretti Espana-Irla, Aaron EL Warren, Lauren N Whitehurst, Alexandra M Stillman, Charles H Hillman, Timothy P Morris]
+    year: 2024
+    venue: Annals of Clinical and Translational Neurology
+    url: https://onlinelibrary.wiley.com/doi/10.1002/acn3.52145
+    summary: Examines the relationships among axonal injury, sleep disturbances, and memory after traumatic brain injury.
+
+  - key: acute-exercise-connectivity-youth-2024
+    title: "Resting-state functional connectivity change in frontoparietal and default mode networks after acute exercise in youth"
+    authors: [Trevor L Cline, Francesca Morfini, Emma M Tinney, Ethan Makarewycz, Katherine Lloyd, Valur Olafsson, Clemens CC Bauer, Arthur F Kramer, Lauren B Raine, Laurel J Gabard-Durnam, Susan Whitfield-Gabrieli, Charles H Hillman]
+    year: 2024
+    venue: Brain Plasticity
+    url: https://content.iospress.com/articles/brain-plasticity/bpl240003
+    summary: Studies changes in frontoparietal and default mode network connectivity after acute exercise in youth.
+
+  - key: mci-bmi-white-matter-2023
+    title: "Influence of mild cognitive impairment and body mass index on white matter integrity assessed by diffusion tensor imaging"
+    authors: [Emma M Tinney, Psyche Loui, Lauren Raine, Lucy Hiscox, Peyton Delgorio, Mary Kramer, Hillary Schwarb, Christopher Martens, Arthur Kramer, Charles Hillman, Curtis Johnson]
     year: 2023
-    venue: Fictional Opinion Quarterly
-    url: https://example.org/placeholder2023trust
-    abstract: >
-      People who trust scientists support climate policy more. Using panel survey data, we show that
-      changes in trust in scientists predict later changes in support for climate policy, but not the
-      reverse. A survey experiment confirms that endorsements by scientists raise support among those
-      who trust scientists.
-
-  - key: placeholder2021local
-    title: Local Opposition to Wind Farms
-    authors: [Alex Placeholder, J. Coauthor]
-    year: 2021
-    venue: Fictional Opinion Quarterly
-    url: https://example.org/placeholder2021local
-    abstract: >
-      Most people support renewable energy but some oppose projects near their homes. Surveying
-      residents before and after wind farms were built, we find that local opposition falls once the
-      wind farms operate, especially where residents share in the revenue.
-
-  - key: placeholder2019measuring
-    title: Measuring Climate Change Attitudes in Surveys
-    authors: [Alex Placeholder, C. Coauthor]
-    year: 2019
-    venue: Fictional Methods Review
-    url: https://example.org/placeholder2019measuring
-    abstract: >
-      Survey questions about climate change differ widely in wording, which makes estimates hard to
-      compare. In a large question wording experiment, we show that measured concern about climate
-      change moves by up to twenty points with wording, and we propose a short battery of questions
-      that gives stable estimates across survey modes.
+    venue: Psychophysiology
+    url: https://onlinelibrary.wiley.com/doi/full/10.1111/psyp.14306/
+    summary: Examines white matter integrity in relation to mild cognitive impairment and body mass index using diffusion tensor imaging.
