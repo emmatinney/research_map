@@ -3,8 +3,15 @@ title: "Emma M Tinney's Research"
 intro: "Research on brain injury, risk, resilience, and brain health across the lifespan."
 
 papers:
-  # Concise topic summaries are paraphrased from the publication titles, not publisher abstracts.
-  - key: concussion-womens-health-2026
+- key: lifestyle-tbi-review-2026
+    title: "The Bidirectional Relationship Between Lifestyle Behaviors in the 24-Hour Activity Cycle and Outcomes in TBI: A Narrative Review"
+    authors: [Emma M Tinney, Khoshna Ande, Goretti Espana-Irla, Mark Nwakamma, Timothy P Morris]
+    year: 2026
+    venue: Brain Injury
+    url: 
+    summary: Reviews the literature and discusses how physical activity, sleep, and sedentary behavior, influence TBI recovery, and how TBI affects participation in these behaviors.
+    
+- key: concussion-womens-health-2026
     title: "The Real-World Impact of Concussions on the Neuropsychological and Menstrual Health of Women"
     authors: [Priya Ravi, Amanda Yad-El Ugboji, Grace Osborne, Maya Jokhadze, Beverly Oleka, Fizza Fatima, Celestin Niyomugabo, Meredith Snook, Emma M Tinney, Goretti Espana-Irla, Kuo-Ting (Tim) Huang, Martina Anto-Ocrah]
     year: 2026
